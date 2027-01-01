@@ -1,2 +1,2 @@
-# production like gcp data engineering pipeline using world bank indicator 
-Tech stack :  GcS big query teraform dataflow dataproc composer GitHub action 
+# Production-like GCP Data Engineering Pipeline Using World Bank Indicators
+Tech Stack: GCS, BigQuery, Terraform, Dataflow, Dataproc, Composer, GitHub Actions.
